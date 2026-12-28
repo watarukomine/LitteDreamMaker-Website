@@ -715,6 +715,18 @@ header .nav-links a:hover {
   margin-bottom: 0.5rem;
 }
 
+/* Footer business info */
+.footer-info {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin: 0.5rem 0;
+}
+
+.footer-info a {
+  color: var(--color-text-muted);
+  text-decoration: underline;
+}
+
 /* Hero lead identify line */
 .lead-identify {
   color: var(--color-text-muted);
