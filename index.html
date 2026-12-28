@@ -36,7 +36,6 @@
     "image": "https://little-dream-maker.com/assets/images/ogp-logo.jpg",
     "@id": "https://little-dream-maker.com/",
     "url": "https://little-dream-maker.com/",
-    "telephone": "",
     "address": {
       "@type": "PostalAddress",
       "addressRegion": "Kanagawa",
@@ -44,7 +43,109 @@
     },
     "areaServed": ["Kanagawa", "Shizuoka", "Tokyo"],
     "priceRange": "¥27,500〜",
-    "description": "助産師提携で安心のニューボーンフォトから七五三、ファミリーフォトまで。出張撮影専門の女性カメラマン。"
+    "description": "助産師提携で安心のニューボーンフォトから七五三、ファミリーフォトまで。出張撮影専門の女性カメラマン。",
+    "sameAs": ["https://lin.ee/PLPyWbQ"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "撮影サービス",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "priceCurrency": "JPY",
+          "price": "27500",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "ニューボーンフォト",
+            "description": "生後間もない赤ちゃんを、提携助産師立ち会いのもと自宅やスタジオで安全に撮影するサービスです。"
+          }
+        },
+        {
+          "@type": "Offer",
+          "priceCurrency": "JPY",
+          "price": "27500",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "七五三・お宮参り（Kids）",
+            "description": "七五三やお宮参りなど、お子様の健やかな成長を神社や思い出の場所でのロケーションフォトとして撮影するサービスです。"
+          }
+        },
+        {
+          "@type": "Offer",
+          "priceCurrency": "JPY",
+          "price": "27500",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "ファミリーフォト・ウェディング",
+            "description": "家族の絆や人生の節目を、出張撮影で色褪せない思い出として残すサービスです。"
+          }
+        }
+      ]
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ニューボーンフォトとは何ですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ニューボーンフォトとは、生後間もない赤ちゃんを、提携する助産師の立ち会いのもと、安全に配慮しながら自宅やスタジオで撮影するサービスです。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "出張撮影の対応エリアはどこですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "神奈川県・静岡県・東京都を中心に出張撮影を行っています。対応エリア外やお車での移動が必要な場合は、交通費（高速代・駐車場代）を実費でご負担いただきます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "料金の目安を教えてください。",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "平日撮影が¥27,500（税込）、休日撮影が¥32,780（税込）からで、どちらも1時間撮影・100枚〜のデータ納品です。団体・法人様は内容に合わせて別途お見積りします。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "七五三やお宮参りの撮影はできますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "はい。神社やお寺、思い出の場所でのロケーションフォトに対応しています。撮影許可が必要な場所では、許可の取得と持ち込みカメラマン料金などをお客様にご負担いただく場合があります。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "追加料金が発生するのはどんな場合ですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "交通費（高速代・駐車場代）の実費、神社・お寺など撮影許可が必要な場所での持ち込みカメラマン料金、お子様の着付けオプション（¥4,950・税込）などで追加料金が発生します。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "撮影データの納品方法を教えてください。",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "納品データはDVDでの送付を基本としています。他のメディアやクラウドでの納品をご希望の場合は、事前にご相談ください。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "予約の相談はどこからできますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "LINE公式アカウントから、撮影のご相談・ご予約を承っています。ご希望の撮影内容やご予定をお伺いした上で、日程を調整いたします。"
+        }
+      }
+    ]
   }
   </script>
 </head>
@@ -58,6 +159,7 @@
         <li><a href="#services">Services</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="#pricing">Plan</a></li>
+        <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -71,6 +173,7 @@
           <img src="/src/assets/images/logo_mark.jpg" alt="LittleDreamMaker Logo" class="hero-logo-mark">
         </div>
         <h1 class="reveal delay-1">『残したい、<br>大切な家族の今を。』<br>を叶えます。</h1>
+        <p class="reveal delay-2 lead-identify">神奈川県西部を拠点に、ニューボーンフォトや七五三の出張撮影を行うプロフォトグラファーです。</p>
         <p class="reveal delay-2">I will make your wish to capture<br>precious family moments come true.</p>
         <a href="#contact" class="btn reveal delay-3">撮影を予約する</a>
       </div>
@@ -121,21 +224,21 @@
               <!-- JSで動的に画像が追加されます -->
             </div>
             <h3>Newborn Photo</h3>
-            <p>助産師提携。生後間もない赤ちゃんの神秘的な姿を安全に撮影します。</p>
+            <p>生後間もない赤ちゃんを、提携助産師立ち会いのもと自宅やスタジオで安全に撮影するサービスです。助産師提携で安心、神秘的な新生児期の姿を残します。</p>
           </div>
           <div class="card reveal delay-1">
             <div id="service-753-slideshow" class="card-image-wrapper">
               <!-- JSで動的に画像が追加されます -->
             </div>
             <h3>Kids & 七五三</h3>
-            <p>七五三、お宮参りなど。お子様の健やかな成長をロケーションフォトで。</p>
+            <p>七五三やお宮参りなど、お子様の健やかな成長を神社や思い出の場所でのロケーションフォトとして撮影するサービスです。</p>
           </div>
           <div class="card reveal delay-2">
             <div id="service-family-slideshow" class="card-image-wrapper">
               <!-- JSで動的に画像が追加されます -->
             </div>
             <h3>Family & Wedding</h3>
-            <p>家族の絆、人生の節目。いつまでも色褪せない思い出を残します。</p>
+            <p>家族の絆や人生の節目を、出張撮影で色褪せない思い出として残すサービスです。</p>
           </div>
         </div>
       </div>
@@ -201,19 +304,19 @@
         </div>
         <div class="pricing-options reveal delay-1">
           <div class="option-item">
-            <span class="option-label font-serif">Info</span>
+            <span class="option-label font-serif">基本情報</span>
             <span class="option-name">出張範囲</span>
             <span class="option-price">神奈川県・静岡県・東京都</span>
             <p class="option-note">※交通費（高速代・駐車場代）は実費ご負担ください。</p>
           </div>
           <div class="option-item">
-            <span class="option-label font-serif">Fee</span>
+            <span class="option-label font-serif">追加費用</span>
             <span class="option-name">持ち込みカメラマン料</span>
             <span class="option-price">別途請求</span>
             <p class="option-note">※神社・お寺などで撮影許可が必要なところでの撮影になる場合、撮影許可はお客様にお取り頂き、持ち込みカメラマン料金等はお客様にご負担いただきます。</p>
           </div>
           <div class="option-item">
-            <span class="option-label font-serif">Option</span>
+            <span class="option-label font-serif">オプション</span>
             <span class="option-name">着付け（お子様1人）</span>
             <span class="option-price">¥4,950（税込）</span>
             <p class="option-note">※お着物はお客さまでご用意ください</p>
@@ -250,6 +353,44 @@
             <p>2ページ: ¥26,400（税込）</p>
             <p>4ページ: ¥30,800（税込）</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container">
+        <h2 class="section-title text-center reveal">FAQ</h2>
+        <p class="text-center reveal delay-1">よくいただくご質問</p>
+        <div class="faq-list reveal delay-2">
+          <details class="faq-item">
+            <summary>ニューボーンフォトとは何ですか？</summary>
+            <p>生後間もない赤ちゃんを、提携する助産師の立ち会いのもと、安全に配慮しながら自宅やスタジオで撮影するサービスです。</p>
+          </details>
+          <details class="faq-item">
+            <summary>出張撮影の対応エリアはどこですか？</summary>
+            <p>神奈川県・静岡県・東京都を中心に出張撮影を行っています。対応エリア外やお車での移動が必要な場合は、交通費（高速代・駐車場代）を実費でご負担いただきます。</p>
+          </details>
+          <details class="faq-item">
+            <summary>料金の目安を教えてください。</summary>
+            <p>平日撮影が¥27,500（税込）、休日撮影が¥32,780（税込）からで、どちらも1時間撮影・100枚〜のデータ納品です。団体・法人様は内容に合わせて別途お見積りします。</p>
+          </details>
+          <details class="faq-item">
+            <summary>七五三やお宮参りの撮影はできますか？</summary>
+            <p>はい。神社やお寺、思い出の場所でのロケーションフォトに対応しています。撮影許可が必要な場所では、許可の取得と持ち込みカメラマン料金などをお客様にご負担いただく場合があります。</p>
+          </details>
+          <details class="faq-item">
+            <summary>追加料金が発生するのはどんな場合ですか？</summary>
+            <p>交通費（高速代・駐車場代）の実費、神社・お寺など撮影許可が必要な場所での持ち込みカメラマン料金、お子様の着付けオプション（¥4,950・税込）などで追加料金が発生します。</p>
+          </details>
+          <details class="faq-item">
+            <summary>撮影データの納品方法を教えてください。</summary>
+            <p>納品データはDVDでの送付を基本としています。他のメディアやクラウドでの納品をご希望の場合は、事前にご相談ください。</p>
+          </details>
+          <details class="faq-item">
+            <summary>予約の相談はどこからできますか？</summary>
+            <p>LINE公式アカウントから、撮影のご相談・ご予約を承っています。ご希望の撮影内容やご予定をお伺いした上で、日程を調整いたします。</p>
+          </details>
         </div>
       </div>
     </section>
